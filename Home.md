@@ -42,4 +42,9 @@ export const routes: Routes = [
 $ ng g s tutor
 ```
 
+### Add Tutor Module with routing
+```
+$ ng g m tutor
+```
 
+https://angular.dev/tutorials/learn-angular
