@@ -9,6 +9,8 @@ $ cd ai-tutor
 $ ng serve
 ```
 
+### tutorial
+https://angular.dev/tutorials/learn-angular
 
 ### Install Tailwindcss CSS with Angular
 https://tailwindcss.com/docs/guides/angular
@@ -47,4 +49,3 @@ $ ng g s tutor
 $ ng g m tutor
 ```
 
-https://angular.dev/tutorials/learn-angular
