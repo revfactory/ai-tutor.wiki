@@ -1,3 +1,4 @@
+https://larainfo.com/blogs/tailwind-css-chat-ui-example
 ```html
 <div class="container mx-auto">
       <div class="min-w-full border rounded lg:grid lg:grid-cols-3">
